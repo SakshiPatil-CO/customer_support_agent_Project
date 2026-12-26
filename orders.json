@@ -1,0 +1,8 @@
+{
+  "ORD1001": {"order_id": "ORD1001", "item": "Wireless Earbuds", "status": "Shipped", "carrier": "BlueDart", "expected_delivery": "2026-12-28"},
+  "ORD1002": {"order_id": "ORD1002", "item": "Running Shoes", "status": "Delivered", "carrier": "Delhivery", "expected_delivery": "2026-12-20"},
+  "ORD1003": {"order_id": "ORD1003", "item": "Laptop Backpack", "status": "Processing", "carrier": "Not assigned yet", "expected_delivery": "2026-12-30"},
+  "ORD1004": {"order_id": "ORD1004", "item": "Smart Watch", "status": "Out for Delivery", "carrier": "Ecom Express", "expected_delivery": "2026-12-26"},
+  "ORD1005": {"order_id": "ORD1005", "item": "Phone Case", "status": "Cancelled", "carrier": "None", "expected_delivery": "N/A"},
+  "ORD1006": {"order_id": "ORD1006", "item": "Bluetooth Speaker", "status": "Shipped", "carrier": "BlueDart", "expected_delivery": "2026-12-29"}
+}

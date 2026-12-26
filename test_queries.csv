@@ -1,0 +1,51 @@
+question,expected_tool,keyword
+What is your return policy?,search_faq,30 days
+Can I return an item I bought last week?,search_faq,30 days
+How long do refunds take?,search_faq,business days
+When will I get my money back after returning something?,search_faq,business days
+How many days does standard shipping take?,search_faq,business days
+Do you offer express delivery?,search_faq,express
+Is shipping free?,search_faq,499
+What is the delivery charge for small orders?,search_faq,49
+Can I cancel my order after placing it?,search_faq,24 hours
+How do I cancel an order?,search_faq,24 hours
+Which payment methods do you accept?,search_faq,upi
+Do you have cash on delivery?,search_faq,cash on delivery
+Is there a warranty on electronics?,search_faq,year
+How long is the warranty on your products?,search_faq,year
+Can I change my delivery address?,search_faq,address
+I entered the wrong address can I update it?,search_faq,address
+Do you ship outside India?,search_faq,india
+What are your customer support hours?,search_faq,monday
+How can I contact support?,search_faq,support@example.com
+Can I exchange a product?,search_faq,30 days
+Where is my order ORD1001?,get_order_status,shipped
+What is the status of ORD1002?,get_order_status,delivered
+Check order ORD1003 please,get_order_status,processing
+Track ORD1004,get_order_status,out for delivery
+Has ORD1005 been cancelled?,get_order_status,cancel
+Status of order ORD1006?,get_order_status,shipped
+When will ORD1001 arrive?,get_order_status,28
+Which courier is delivering ORD1001?,get_order_status,bluedart
+What item is in order ORD1003?,get_order_status,backpack
+Was ORD1002 delivered?,get_order_status,delivered
+Tell me about my order ORD1004,get_order_status,watch
+Expected delivery date for ORD1006?,get_order_status,29
+Is order ORD1003 shipped yet?,get_order_status,processing
+ORD1005 status?,get_order_status,cancel
+Can you check ORD9999 for me?,get_order_status,
+Status of order ORD0000,get_order_status,
+where is ord1001,get_order_status,shipped
+I ordered earbuds. The order id is ORD1001. When is it coming?,get_order_status,shipped
+order ORD1002 delivery date?,get_order_status,20
+ORD1004 ka status batao,get_order_status,out for delivery
+I want to speak to a manager,create_support_ticket,ticket
+My package arrived damaged and I want compensation,create_support_ticket,ticket
+I was charged twice for the same order,create_support_ticket,ticket
+Please change the email address on my account,create_support_ticket,ticket
+I want to place a bulk order for my company,create_support_ticket,ticket
+Someone used my card without permission,create_support_ticket,ticket
+Hi,none,
+Thanks for your help,none,
+What is the weather today,none,
+Who are you,none,

@@ -1,0 +1,12 @@
+[
+  {"question": "What is your return and exchange policy?", "answer": "You can return or exchange items within 30 days of delivery, as long as they are unused and in the original packaging.", "keywords": ["return", "exchange", "policy", "send back"]},
+  {"question": "How long do refunds take?", "answer": "Refunds are processed within 5-7 business days after we receive the returned item. The money goes back to the original payment method.", "keywords": ["refund", "money back", "reimbursement"]},
+  {"question": "How long does shipping take?", "answer": "Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days.", "keywords": ["shipping", "delivery time", "deliver", "express", "standard", "days"]},
+  {"question": "Is shipping free?", "answer": "Shipping is free for orders above ₹499. For smaller orders a flat delivery charge of ₹49 applies.", "keywords": ["free shipping", "delivery charge", "shipping cost", "shipping fee", "free", "charge"]},
+  {"question": "Can I cancel my order?", "answer": "You can cancel an order within 24 hours of placing it, as long as it has not been shipped yet.", "keywords": ["cancel", "cancellation"]},
+  {"question": "Which payment methods do you accept?", "answer": "We accept credit and debit cards, UPI, net banking and cash on delivery.", "keywords": ["payment", "pay", "upi", "card", "cash on delivery", "cod", "net banking"]},
+  {"question": "Do your products have a warranty?", "answer": "All electronics come with a 1-year manufacturer warranty. Other products are covered by the 30-day return policy.", "keywords": ["warranty", "guarantee", "electronics", "repair"]},
+  {"question": "Can I change my delivery address?", "answer": "You can change the delivery address before the order is shipped by contacting our support team with your order ID.", "keywords": ["address", "change address", "wrong address", "update address"]},
+  {"question": "Do you ship internationally?", "answer": "We currently ship only within India. International shipping is not available yet.", "keywords": ["international", "outside", "abroad", "country", "india", "overseas"]},
+  {"question": "How can I contact customer support?", "answer": "Our support team is available Monday to Saturday, 9 AM to 6 PM IST. You can email us at support@example.com.", "keywords": ["contact", "support", "email", "hours", "timing", "phone", "reach"]}
+]
