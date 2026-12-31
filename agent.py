@@ -10,7 +10,7 @@ from langchain_core.messages import AIMessage, HumanMessage, SystemMessage, Tool
 from langchain_core.tools import tool
 from langchain_groq import ChatGroq
 
-DATA = Path(__file__).parent / "data"
+DATA = Path(__file__).parent
 ORDER_API_URL = os.getenv("ORDER_API_URL", "http://127.0.0.1:8000")
 
 STOPWORDS = {
