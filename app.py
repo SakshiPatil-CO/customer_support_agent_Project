@@ -43,7 +43,8 @@ div.stButton > button:hover {background: #0F766E; color: white; border-color: #0
 # ---------- Sidebar ----------
 with st.sidebar:
     st.header("⚙️ Settings")
-    api_key = st.text_input("Groq API Key", type="password", value=os.getenv("GROQ_API_KEY", ""))
+    user_key = st.text_input("Groq API Key (optional)", type="password")
+    api_key = user_key or os.getenv("GROQ_API_KEY", "")
     model_name = st.text_input("Groq model", value="openai/gpt-oss-120b")
     show_tools = st.checkbox("Show tool calls", value=True)
     if st.button("🗑️ Clear chat"):
